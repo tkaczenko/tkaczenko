@@ -1,16 +1,13 @@
-## Hi there 👋
+### Andrii Tkachenko
 
-<!--
-**tkaczenko/tkaczenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer at EPAM Systems, based in Porto, Portugal. 9+ years in Java back-end and TypeScript/Angular front-end development.
 
-Here are some ideas to get you started:
+I build event-driven microservices on Java 21, Spring Boot 4, RabbitMQ, PostgreSQL and Google Cloud. I use AI-assisted development every day (Claude Code, MCP).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work is in private company repositories, so my public activity here is small.
+
+**Open source**
+- [auditor](https://github.com/tkaczenko/auditor): Spring Boot library that audits inbound and outbound HTTP traffic to an SQL database. Published on Maven Central.
+- [cardreader](https://github.com/tkaczenko/cardreader): CLI that reads the Ukrainian ePassport and ID card over NFC. Approved contributions to JMRTD.
+
+[LinkedIn](https://www.linkedin.com/in/tkaczenko)
